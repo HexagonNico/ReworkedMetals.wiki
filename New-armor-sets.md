@@ -1,1 +1,3 @@
-stub
+ReworkedMetals adds new armour sets and modifies some of the vanilla armour sets to rebalance the game's progression.
+
+Most of the armour pieces can be crafted as regular Minecraft armour. The crafting of netherite armour has been modified to be consistent with other armour sets. The crafting for diamond armour has been removed to replace diamond armour with steel armour, diamond armour can however still be obtained through other means.
