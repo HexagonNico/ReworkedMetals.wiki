@@ -1,5 +1,9 @@
 ReworkedMetals adds new tool sets and modifies some of the vanilla tool sets to rebalance the game's progression.
 
+Most of the tools can be crafted as regular Minecraft tools. The crafting of netherite tools has been modified to be consistent with other tools. The crafting for diamond tools has been removed to replace diamond tools with steel tools, diamond tools can however still be obtained through other means.
+
+## Tools stats
+
 The following table show the stats of all tool sets, both vanilla tools and ReworkedMetals' tools
 
 | Tool | Level | Durability | Mining speed | Base damage | Enchantment value |
@@ -13,8 +17,6 @@ The following table show the stats of all tool sets, both vanilla tools and Rewo
 | Steel | 3 | 1561 | 8.0 | 3.0 | 10 |
 | Diamond | 3 | 1561 | 8.0 | 3.0 | 10 |
 | Netherite | 4 | 2031 | 9.0 | 4.0 | 15 |
-
-The tools above can be crafted as regular Minecraft tools. The crafting of netherite tools has been modified to be consistent with other tools. The crafting for diamond tools has been removed to replace diamond tools with steel tools, diamond tools can however still be obtained through other means.
 
 ## Smithing table upgrades
 
