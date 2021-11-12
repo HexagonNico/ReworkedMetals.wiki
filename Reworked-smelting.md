@@ -20,3 +20,7 @@ Furnaces in ReworkedMetals have four input slots instead of one because they can
 Alloys are created in the same way ores are smelted, but they require different ores.
 
 ![Smelt bronze example](https://imgur.com/PuKp7Bd.png)
+
+### List of all recipes
+
+![Recipes](https://imgur.com/PgubJpw.png)
