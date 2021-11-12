@@ -9,3 +9,4 @@
 ### New sets of gear
 
 - [[Tools|New tool sets]]
+- [[Armor|New armor sets]]
