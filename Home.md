@@ -24,7 +24,7 @@ In case you have any doubts about any of the mod's features, this is the place t
 
 - Customization
 
-  * Configs
+  * [[Configs|Configs]]
   * Data packs
 
 ## Contributing
