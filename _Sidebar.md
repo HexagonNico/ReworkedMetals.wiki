@@ -15,4 +15,4 @@
 ### Customization
 
 - [[Configs|Configs]]
-- Data packs
+- [[Data packs|Data packs]]
