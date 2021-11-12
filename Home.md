@@ -19,8 +19,8 @@ In case you have any doubts about any of the mod's features, this is the place t
 
 - New sets of gear
 
-  * Tools
-  * Armor
+  * [[Tools|New tool sets]]
+  * [[Armor|New armor sets]]
 
 - Customization
 
