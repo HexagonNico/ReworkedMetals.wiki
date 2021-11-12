@@ -28,3 +28,9 @@ The blast furnace is currently the furnace of the highest tier.
 It will allow you to smelt steel and netherite.
 
 ![Blast furnace crafting](https://imgur.com/SdpL72R.png)
+
+## Kiln
+
+The kiln is not used to smelt ores. Instead, it is used to craft other items that require smelting that are not ores, such as glazed terracotta and netherite scrap.
+
+![Kiln crafting](https://imgur.com/t1YkvRz.png)
