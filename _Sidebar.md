@@ -5,3 +5,7 @@
 - [[Getting started|Getting started]]
 - [[Reworked smelting|Reworked smelting]]
 - [[Crafting changes|Crafting changes]]
+
+### New sets of gear
+
+- [[Tools|New tool sets]]
