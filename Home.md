@@ -3,29 +3,24 @@ Welcome to the **ReworkedMetals** wiki!
 This wiki contains some general information about the mod and its features.  
 In case you have any doubts about any of the mod's features, this is the place to go.
 
-**This wiki is currently a work in progress!**
-
 ![Image Cover](https://imgur.com/KkE78Ik.png)
 
 ## Index
 
-- [[Home|Home]]
-- Guides
+#### Content
 
-  * [[Getting started|Getting started]]
-  * [[Reworked smelting|Reworked smelting]]
-  * Smithing upgrades
-  * [[Crafting changes|Crafting changes]]
+- [[New furnace tiers|Furnace Tiers]]
+- [[New ores|New ores]]
+- [[New tools|New tools]]
+- [[New armor|New armor]]
+- [[New smelting system|New smelting system]]
+- [[Smithing upgrades|Smithing upgrades]]
+- [[Crafting changes|Crafting changes]]
 
-- New sets of gear
+#### Customization
 
-  * [[Tools|New tool sets]]
-  * [[Armor|New armor sets]]
-
-- Customization
-
-  * [[Configs|Configs]]
-  * [[Data packs|Data packs]]
+- [[Configs|Configs]]
+- [[Data packs|Data packs]]
 
 ## Contributing
 
