@@ -1,16 +1,14 @@
 ### [[Home|Home]]
 
-### Guides
+### Content
 
-- [[Getting started|Getting started]]
-- [[Reworked smelting|Reworked smelting]]
-- Smithing upgrades
+- [[New furnace tiers|Furnace Tiers]]
+- [[New ores|New ores]]
+- [[New tools|New tools]]
+- [[New armor|New armor]]
+- [[New smelting system|New smelting system]]
+- [[Smithing upgrades|Smithing upgrades]]
 - [[Crafting changes|Crafting changes]]
-
-### New sets of gear
-
-- [[Tools|New tool sets]]
-- [[Armor|New armor sets]]
 
 ### Customization
 
