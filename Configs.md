@@ -1,17 +1,17 @@
 Most of the features of ReworkedMetals can be tweaked in the config file
 
-## Crafting config
+### Smelting options
 
-- `ingotsRequireTwoOre`: When enabled, crafting an ingot will require two chunks of raw ore (default: true). Set this to false to only require one raw ore per ingot.
-- `consistentNetheriteCrafting`: Makes netherite tools and armor craftable the same way as other tools and armor (default: true). Set this to false to re-enable the vanilla crafting with the smithing table.
-- `requireCampfireForSmeltery`: When enabled, crafting a smeltery will require a campfire and a block of clay (defaul: true). Set this to false to make it equal to the vanilla furnace recipe.
-- `requireCoalForCampfire`: When set to false, the campfire crafting recipe will not require coal/charcoal (default: false). Set this to true to reset the vanilla recipe.
-- `disableDiamondsCrafting`: When enable, disables the crafting recipes for diamond tools (default: true). Set this to false to make diamond tools craftable.
+The config file provides options to change the smelting system.
 
-## World generation config
+There are options to require only one raw ore per ingot instead of two (1.17 and 1.16) and to use ore blocks instead of raw ores (1.16)
 
-- `tinOreGenEnabled`, `tungstenOreGenEnabled`: Enables/Disables natural generation of ores.
-- `tinOreMinHeight`, `tungstenOreMinHeight`: Minimum height at which ores generate.
-- `tinOreMaxHeight`, `tungstenOreMaxHeight`: Maximum height at which ores generate.
-- `tinOreVeinSize`, `tungstenOreVeinSize`: Maximum size of a single vein of ores.
-- `tinOreAttempts`, `tungstenOreAttempts`: Number of generation attempts per chunk.
+### Crafting changes
+
+ReworkedMetals changes some vanilla crafting recipes, for example the campfire and the smoker, it disables the crafting for diamond gear and makes the crafting of netherite items more consistent. All of these changes are reversible by changing the configs.
+
+The config file also provides an option to disable the crafting of metal blocks in case there are conflicts with other mods.
+
+### World generation config
+
+All the ores added by ReworkedMetals can be disabled/reconfigured in the config file.
