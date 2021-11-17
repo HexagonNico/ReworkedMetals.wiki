@@ -31,7 +31,6 @@ Some tools can be upgraded with a smithing table to change their stats. The foll
 | Steel           |     3 |       1561 |          8.0 |         3.0 |                10 |
 | Steel + Diamond | 4 (+) |   1970 (+) |      6.0 (-) |         3.0 |                10 |
 | Steel + Emerald |     3 |   1000 (-) |      9.5 (+) |         3.0 |            14 (+) |
-| Tool            | Level | Durability | Mining speed | Base damage | Enchantment value |
 
 | Tool        | Level | Durability | Mining speed | Base damage | Enchantment value |
 |-------------|-------|------------|--------------|-------------|-------------------|
