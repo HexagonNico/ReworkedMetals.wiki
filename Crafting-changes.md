@@ -9,3 +9,4 @@ Here is a list of all main changes:
 * Netherite tools are now crafted the same way other tools are, they no longer need the smithing table.
 * Cactus dye, sea pickle dye and popped chorus fruit can now be cooked at a campfire and in the smoker.
 * Cracked brick variants and smooth stones are now crafted at the stonecutter, they do not need to be smelted.
+* The stonecutter can now also be crafted with cobblestone and tungsten.
