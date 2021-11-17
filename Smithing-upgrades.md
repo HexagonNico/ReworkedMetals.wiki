@@ -4,4 +4,6 @@ Iron and steel tools can be upgraded with a diamond to increase durability and d
 
 Netherite armor can be upgraded with a diamond to increase toughness and knockback resistance and decrease movement speed, or with a gold ingot to make it pinglings-safe but decrease durability and protection.
 
+Golden tools can be upgraded with a ruby to increase durability and base attack damage.
+
 ![Recipes](https://imgur.com/dd2sNDr.png)
