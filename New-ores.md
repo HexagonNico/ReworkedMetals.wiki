@@ -25,7 +25,7 @@ Vanadium is a medium-high tier metals that generates between y=0 and y=15 and is
 
 Vanadium can be smelted into vanadium ingots that can be used to craft a blast furnace, which can be used to create steel.
 
-![Vanadium]()
+![Vanadium](https://imgur.com/w7E1W3a.png)
 
 ## Ruby
 
@@ -33,4 +33,4 @@ Ruby is a gem that generates only in shattered savanna plateau biomes the same w
 
 They can be used to upgrade gold tools with a smithing table.
 
-![Ruby]()
+![Ruby](https://imgur.com/QYTZyC8.png)
