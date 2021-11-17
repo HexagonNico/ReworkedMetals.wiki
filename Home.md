@@ -5,7 +5,7 @@ In case you have any doubts about any of the mod's features, this is the place t
 
 **This wiki is currently a work in progress!**
 
-![Image Cover](https://imgur.com/bWAG6Hp.png)
+![Image Cover](https://imgur.com/KkE78Ik.png)
 
 ## Index
 
