@@ -1,16 +1,12 @@
-### [[Home|Home]]
+### [Home](Home.md)
 
 ### Content
 
-- [[New furnace tiers|Furnace Tiers]]
-- [[New ores|New ores]]
-- [[New tools|New tools]]
-- [[New armor|New armor]]
-- [[New smelting system|New smelting system]]
-- [[Smithing upgrades|Smithing upgrades]]
-- [[Crafting changes|Crafting changes]]
+- [New smelting system](New-smelting-system.md)
+- [Ores and metals](Ores-and-metals.md)
+- [Tools and armor](Tools-and-armor.md)
 
 ### Customization
 
-- [[Configs|Configs]]
-- [[Data packs|Data packs]]
+- [Integration with other mods](Integration.md)
+- [Add recipes with a datapack](Smelting-recipe-json.md)

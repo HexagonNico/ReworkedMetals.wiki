@@ -1,5 +1,4 @@
-If you are planning to play with other mods you may need to add more smelting recipes with a datapack.  
-I recommend to use [OpenLoader](https://www.curseforge.com/minecraft/mc-mods/open-loader) for it.
+If you are planning to play with other mods you may need to add more smelting recipes with a datapack or with CraftTweaker.
 
 Here is an example of how recipes can be added.
 

@@ -1,30 +1,24 @@
+
+![ReworkedMetals](Title.png)
+
 Welcome to the **ReworkedMetals** wiki!
 
 This wiki contains some general information about the mod and its features.  
 In case you have any doubts about any of the mod's features, this is the place to go.
 
-![Image Cover](https://imgur.com/KkE78Ik.png)
+Both this wiki and the mod are constantly being updated.
+This wiki contains information about the latest version of ReworkedMetals,
+some features might be different if you are using a different version of the mod or a different version of Minecraft.
 
 ## Index
 
 #### Content
 
-- [[New furnace tiers|Furnace Tiers]]
-- [[New ores|New ores]]
-- [[New tools|New tools]]
-- [[New armor|New armor]]
-- [[New smelting system|New smelting system]]
-- [[Smithing upgrades|Smithing upgrades]]
-- [[Crafting changes|Crafting changes]]
+- [New smelting system](New-smelting-system.md)
+- [Ores and metals](Ores-and-metals.md)
+- [Tools and armor](Tools-and-armor.md)
 
 #### Customization
 
-- [[Configs|Configs]]
-- [[Data packs|Data packs]]
-
-## Contributing
-
-Any help is always appreciated!
-
-If you would like to report a problem with the mod, please open an [Issue](https://github.com/HexagonNico/ReworkedMetals/issues).  
-If you want to suggest an improvement, or you have a solution for a problem, you can open a [Pull Request](https://github.com/HexagonNico/ReworkedMetals/pulls).
+- [Integration with other mods](Integration.md)
+- [Add recipes with a datapack](Smelting-recipe-json.md)
