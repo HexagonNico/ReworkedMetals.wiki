@@ -16,7 +16,7 @@ You can put up to four stacks of the same ore in the input slots, this allows fo
 
 The main reason why furnaces have four input slots is that ReworkedMetals allows you to smelt more ores into alloys. You only need to place the right amount of ores in the input slots to get the right metal. JEI can show all the recipes for alloys.
 
-The alloys that can (currently) be created are bronze, invar, steel and netherite. Look at [Ores and metals](Ores-and-metals.md) for a full list.
+The alloys that can (currently) be created are bronze, invar, steel and netherite. Look at [[Ores and metals|Ores and metals]] for a full list.
 
 ![Bronze example](pictures/crafting/bronze.png)
 
@@ -41,6 +41,6 @@ Below are all the ore smelting recipes added by Reworked Metals.
 ## Smithing upgrades
 
 The smithing table can now be used to upgrade a lot of different tools and armor pieces.
-Look at [Tools and armor](Tools-and-armor.md) for a full list.
+Look at [[Tools and armor|Tools and armor]] for a full list.
 
 ![Smithing](pictures/crafting/gilded_netherite.png)
