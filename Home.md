@@ -1,5 +1,5 @@
 
-![ReworkedMetals](Title.png)
+![ReworkedMetals](pictures/Title.png)
 
 Welcome to the **ReworkedMetals** wiki!
 
