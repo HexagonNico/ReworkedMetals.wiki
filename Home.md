@@ -12,13 +12,13 @@ some features might be different if you are using a different version of the mod
 
 ## Index
 
-#### Content
+### Guides
 
-- [[New smelting system|New smelting system]]
-- [[Ores and metals|Ores and metals]]
-- [[Tools and armor|Tools and armor]]
+- [[Furnace tier system|Furnace tier system]]
+- [[Alloying system|Alloying system]]
 
-#### Customization
+### New Content
 
-- [[Integration with other mods|Integration]]
-- [[Add recipes with a datapack|Smelting recipe json]]
+- [[New ores|New ores]]
+- [[Tools sets|Tools sets]]
+- [[Armor sets|Armor sets]]
